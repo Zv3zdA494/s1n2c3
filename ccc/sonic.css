@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois+Shadow&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    box-sizing: border-box;
+    background-color: #2A2C69;
+}
+
+h1 {
+    font-family: 'Jacques Francois Shadow';
+    text-align: center;
+    color: white;
+}
+
+p {
+    text-align: center;
+    margin-top: auto;
+    color: rgb(255, 255, 255)
+}
+
+.image1 {
+    display: flex;
+    justify-content: space-around;
+    width: 500px;
+    height: 300px;
+    margin-left: 25%;
+    gap: 40px;
+}
+
+h2 {
+    margin-right: auto;
+    text-align: right;
+    color: white;
+    font-size: 0.4cm;
+}
+
+h3 {
+    margin-left: auto;
+    text-align: left;
+    color: white;
+    font-size: 0.4cm;
+}
+
+h4 {
+    font-family: 'Jacques Francois Shadow';
+    text-align: center;
+    color: white;
+}
+
+section {
+    color: white;
+}
+
+.burger {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001; 
+    cursor: pointer;
+    width: 30px;
+}
+
+.burger span {
+    display: block;
+    height: 3px;
+    background: rgb(0, 0, 0);
+    margin: 5px 0;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 250px;
+    height: 100vh;
+    background: rgb(3, 9, 102);
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    transition: 0.4s; 
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+
+.side-menu.open {
+    left: 0; 
+}
+ 
+.menu-input {
+    display: none;
+}
+
+.menu-title, .side-menu > a {
+    display: block;
+    padding: 10px 0; 
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit; 
+}
+
+.menu-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding-left: 20px; 
+}
+
+.menu-input:checked ~ .menu-content {
+    max-height: 200px;
+}
+
+.menu-title {
+    display: block;
+    padding: 15px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu-content {
+    max-height: 0; 
+    overflow: hidden;
+    transition: max-height 0.4s ease; 
+    background: rgba(0, 0, 0, 0.2); 
+}
+
+.menu-input:checked ~ .menu-content {
+    max-height: 300px;
+}
+
+.menu-content a {
+    padding: 12px 15px 12px 35px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: all 0.3s ease; 
+    cursor: pointer;
+}
+
+.side-menu > a, 
+.menu-title {
+    padding: 15px 20px; 
+    display: block;
+    box-sizing: border-box; 
+    width: 100%;
+    text-align: left; 
+}
+
+.side-menu a {
+    padding-left: 20px;
+}
+
+.menu-content a:hover {
+    color: #8ed3ee; 
+}

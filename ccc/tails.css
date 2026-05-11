@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    box-sizing: border-box;
+    background-color: #E68422;
+}
+
+h1 {
+    font-family: "Sekuya", system-ui;
+    text-align: center;
+    color: white;
+}
+
+p {
+    text-align: right;
+    color: rgb(255, 255, 255)
+}
+
+.character-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    gap: 50px;              
+    margin: 50px auto;    
+    padding: 20px;
+    max-width: 1200px;    
+    flex-wrap: wrap;
+}
+
+.character-image img {
+    width: 350px;          
+    height: auto;
+}
+
+.character-card { 
+    border: none;                   
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 600px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+
+.character-card p {
+    font-size: 1.2em;              
+    line-height: 1.6;              
+}
+
+.character-container.reverse {
+    flex-direction: row-reverse;
+}
+
+.character-container.reverse .character-card {
+    text-align: right;
+}
+
+h2 {
+    font-family: "Sekuya", system-ui;;
+    width: 100%;     
+    text-align: center;
+    display: block;      
+    color: rgb(255, 255, 255);
+    margin-bottom: 5px; 
+    padding-bottom: 0;
+}
+
+h3 {
+    font-family: "Sekuya", system-ui;;
+    text-align: center;
+    color: white;
+}
+
+.burger {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001; 
+    cursor: pointer;
+    width: 30px;
+}
+
+.burger span {
+    display: block;
+    height: 3px;
+    background: rgb(0, 0, 0);
+    margin: 5px 0;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 250px;
+    height: 100vh;
+    background: rgb(228, 228, 22);
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    transition: 0.4s; 
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+
+.side-menu.open {
+    left: 0; 
+}
+ 
+.menu-input {
+    display: none;
+}
+
+.menu-title, .side-menu > a {
+    display: block;
+    padding: 10px 0; 
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit; 
+}
+
+.menu-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding-left: 20px; 
+}
+
+.menu-input:checked ~ .menu-content {
+    max-height: 200px;
+}
+
+.menu-title {
+    display: block;
+    padding: 15px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu-content {
+    max-height: 0; 
+    overflow: hidden;
+    transition: max-height 0.4s ease; 
+    background: rgba(0, 0, 0, 0.2); 
+}
+
+.menu-input:checked ~ .menu-content {
+    max-height: 300px;
+}
+
+.menu-content a {
+    padding: 12px 15px 12px 35px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: all 0.3s ease; 
+    cursor: pointer;
+}
+
+.side-menu > a, 
+.menu-title {
+    padding: 15px 20px; 
+    display: block;
+    box-sizing: border-box; 
+    width: 100%;
+    text-align: left; 
+}
+
+.side-menu a {
+    padding-left: 20px;
+}
+
+.menu-content a:hover {
+    color: #f1896a; 
+}
+
